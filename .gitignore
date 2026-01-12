@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+venv2/
+env/
+ENV/
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch models and checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+models/
+saved_models/
+
+# IDE and editors
+.vscode/
+.idea/
+.kiro/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs and debugging
+*.log
+logs/
+debug.log
+error.log
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Data files - Dataset not included in repository
+lung_image_sets/
+*.jpeg
+*.jpg
+# *.png  # Keep this commented to allow generated plots
+# *.tiff
+# *.bmp
+
+# Generated output files
+*.png
+*.csv
+*.pdf
+*.html
+results/
+outputs/
+plots/
+
+# Machine learning specific
+wandb/
+mlruns/
+.mlflow/
+tensorboard_logs/
+tb_logs/
+
+# Conda
+.conda/
+*.conda
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Lab
+.jupyter/
+
+# Large files (Git LFS candidates)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Configuration files with sensitive data
+config.json
+secrets.json
+.env.local
+.env.production
+
+# Cache directories
+.cache/
+cache/
+/lung_image_sets
